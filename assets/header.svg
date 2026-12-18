@@ -112,13 +112,13 @@
     <!-- pills -->
     <g class="fade sans" style="animation-delay:1.1s" font-size="14" font-weight="600" text-anchor="middle">
       <rect x="72" y="326" width="170" height="32" rx="16" fill="#7C4DFF" fill-opacity="0.14" stroke="#A78BFA" stroke-opacity="0.5"/>
-      <text x="157" y="347" fill="#DDD6FE">Clean Architecture</text>
+      <text x="157" y="347" fill="#DDD6FE">SOLID Principles</text>
       <rect x="254" y="326" width="138" height="32" rx="16" fill="#22D3EE" fill-opacity="0.10" stroke="#22D3EE" stroke-opacity="0.45"/>
-      <text x="323" y="347" fill="#A5F3FC">Microservices</text>
+      <text x="323" y="347" fill="#A5F3FC">System Design</text>
       <rect x="404" y="326" width="152" height="32" rx="16" fill="#F472B6" fill-opacity="0.10" stroke="#F472B6" stroke-opacity="0.45"/>
-      <text x="480" y="347" fill="#FBCFE8">SOLID Principles</text>
+      <text x="480" y="347" fill="#FBCFE8">Design Patterns</text>
       <rect x="568" y="326" width="126" height="32" rx="16" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.45"/>
-      <text x="631" y="347" fill="#A7F3D0">•Optimize Database</text>
+      <text x="631" y="347" fill="#A7F3D0">Optimize Database</text>
     </g>
 
     <!-- ===== right: live microservices graph ===== -->
