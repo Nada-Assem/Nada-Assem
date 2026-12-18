@@ -83,8 +83,8 @@
     <g class="fade" style="animation-delay:0.85s">
       <text x="72" y="292" class="mono" font-size="22" fill="#22D3EE">&gt;</text>
       <g class="mono" font-size="22" fill="#C9D1D9">
-        <text x="100" y="292" textLength="516" lengthAdjust="spacingAndGlyphs" clip-path="url(#type0)">designing scalable APIs &amp; microservices</text>
-        <text x="100" y="292" textLength="410" lengthAdjust="spacingAndGlyphs" clip-path="url(#type1)">optimizing SQL Server for speed</text>
+        <text x="100" y="292" textLength="516" lengthAdjust="spacingAndGlyphs" clip-path="url(#type0)">designing scalable APIs</text>
+        <text x="100" y="292" textLength="410" lengthAdjust="spacingAndGlyphs" clip-path="url(#type1)">optimizing Database for speed</text>
         <text x="100" y="292" textLength="463" lengthAdjust="spacingAndGlyphs" clip-path="url(#type2)">writing clean, SOLID, testable code</text>
         <text x="100" y="292" textLength="529" lengthAdjust="spacingAndGlyphs" clip-path="url(#type3)">turning business problems into software</text>
       </g>
