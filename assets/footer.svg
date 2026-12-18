@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title">
+  <title id="title">Thanks for stopping by. Let's build something scalable together.</title>
+  <defs>
+    <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#512BD4"/>
+      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#0891B2"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="170" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; }
+  </style>
+  <g clip-path="url(#frame)">
+    <path fill="url(#w2)" fill-opacity="0.35">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0 40 C200 10 400 70 600 40 C800 10 1000 70 1200 40 V170 H0 Z;
+                M0 50 C200 80 400 20 600 50 C800 80 1000 20 1200 50 V170 H0 Z;
+                M0 40 C200 10 400 70 600 40 C800 10 1000 70 1200 40 V170 H0 Z"/>
+    </path>
+    <path fill="url(#w1)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0 62 C250 92 450 32 700 62 C900 86 1050 40 1200 58 V170 H0 Z;
+                M0 58 C250 34 450 90 700 58 C900 34 1050 84 1200 64 V170 H0 Z;
+                M0 62 C250 92 450 32 700 62 C900 86 1050 40 1200 58 V170 H0 Z"/>
+    </path>
+    <text x="600" y="122" text-anchor="middle" class="sans" font-size="24" font-weight="700" fill="#FFFFFF">Thanks for stopping by!</text>
+    <text x="600" y="150" text-anchor="middle" class="mono" font-size="15" fill="#E0E7FF">await BuildSomethingScalableAsync(you, me);</text>
+  </g>
+</svg>

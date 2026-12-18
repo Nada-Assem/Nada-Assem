@@ -1,53 +1,262 @@
-<h1 align="center">Hi👋 I'm Nada Assem</h1>
+<div align="center">
+
+<img src="assets/header.svg" width="100%" alt="Nada Assem: Software Engineer, Back End Developer (.NET)"/>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/nada-assem-3030a81b5/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:nadaassem81@gmail.com"><img src="https://img.shields.io/badge/Email-nadaassem81@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/Nada-Assem/Nada-Assem/raw/main/assets/Nada_Assem_CV.pdf"><img src="https://img.shields.io/badge/CV-Download_PDF-512BD4?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Download CV"/></a>
+<img src="https://komarev.com/ghpvc/?username=nada-assem&label=Profile+views&color=7c3aed&style=for-the-badge" alt="Profile views"/>
+
+</div>
+
+<br/>
+
+## 👩‍💻 About Me
+
+<img src="assets/about.svg" width="100%" alt="NadaAssem.cs: an introduction written as a C# class"/>
+
+I'm a **Back End Developer (.NET)** with **2+ years** of building scalable, production-grade systems. I care about **Clean Architecture**, **Microservices** and **SOLID** code that the next developer is glad to open. My best work happens where business logic gets complicated: data pipelines, payments, real-time sync and slow queries that need to get fast.
+
+Before writing production code I was a **competitive programmer** with the ICPC Luxor community, and I still love teaching: **250+ students** have learned programming and AI from me.
+
+<br/>
+
+## 📈 Impact in Numbers
+
+<img src="assets/impact.svg" width="100%" alt="2+ years of production .NET, 40% faster SQL Server, 10K+ active users, 250+ students taught"/>
+
+<br/>
+
+## 🧰 Tech Stack
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=26&pause=1000&center=true&vCenter=true&width=435&lines=Software+Engineer;+Computer+Science+graduate;Back-end+Developer+(.NET);competitive+programmer;Always+learn+new+things" alt="Typing SVG" /></a>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,azure,aws,git,github,visualstudio,vscode,postman,linux,windows,cpp&perline=12" alt="Main tools"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,bootstrap,flutter,dart,firebase,c,py,figma&perline=12" alt="More tools"/>
 </p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nada-assem&label=Profile%20views&color=0e75b6&style=flat" alt="nada-assem" width=15%/> </p>
+<img src="assets/skills.svg" width="100%" alt="Skills by area: back-end, data, cloud and integration, architecture, front-end and mobile, tools and practices"/>
 
+<br/>
 
-<p> <img src = "https://i.pinimg.com/originals/3f/7e/4e/3f7e4eff7c96e9fe4b8b4b1ff3f7bdb5.gif" width = 6.5%> 
-	<span style="font-weight: bold; font-size: larger;">About me </span>
-<img align="right" src="https://github.com/Nada-Assem/Nada-Assem/blob/main/Right_Side.gif?raw=true" width=30%>
-</p>
+## 🚀 Featured Work
 
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<br><br>
+### 📊 Ettijah
+**Saudi capital-market data & analytics platform**
 
-- 🏫 `Bachelor's degree in Computer Science` from the Faculty of Computers and Information, Luxor University
-- :technologist: I love using Software to solve every `Problem`.
-- :computer: I am a competitive programmer.
-- :nerd_face: Always `learning new things`.
-- 🌱 I’m currently learning `Back End (ASP.NET)`
+I designed, built and deployed **the entire backend on my own**: automated pipelines (Hangfire + Playwright) for daily prices and disclosures, market-data integrations with cross-source deduplication, a bulk Excel engine, cloud document archiving, and real-time alerts over WebSockets, push, SMS and email.
 
-<br>
+![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![Hangfire](https://img.shields.io/badge/Hangfire-1F6FEB?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS_(EC2,_S3,_SES)-232F3E?style=flat-square)
 
-<br></br>
+</td>
+<td width="50%" valign="top">
 
+### ⚽ VOLTSports Hub
+**Multi-tenant management & booking system**
 
-## <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Connect-with-me.gif?raw=true" width="5%"> Connect with me
-<p align="center">
-<a href="mailto:nadaassem81@gmail.com"><img img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Gmail"/></a>
-	<a href="https://www.linkedin.com/in/nada-assem-3030a81b5/"><img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-	<a href="https://www.facebook.com/nada.3ssem"><img src="https://img.shields.io/badge/facebook-%231877F2.svg?style=plastic&logo=facebook&logoColor=white" alt="Facebook"/></a>
-</p>
+A booking ecosystem for sports hubs and academies, with an admin portal and vendor and consumer apps. I built the **booking and scheduling engines** with dynamic pricing, **shared payments with split-bill logic**, and a **digital wallet & loyalty** system, plus role-based access.
 
+![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-6D28D9?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square)
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="3%"> Languages and Tools
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+### 🍽️ Sonata Ecosystem
+**Restaurant POS, CRM, self-ordering & call center**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nada-assem&show_icons=true&text_color=000000&locale=en&layout=compact" alt="nada-assem" /></p>
+Microservices for **10K+ active users**: a self-ordering app with online payments and real-time kitchen tracking, an analytics dashboard, call-center-to-POS order routing, and sync with **Oracle Simphony over AWS SQS**. SQL tuning cut response times by **up to 40%**.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nada-assem&show_icons=true&locale=en" alt="nada-assem" /></p>
+![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-0E7490?style=flat-square)
+![AWS SQS](https://img.shields.io/badge/AWS_SQS-FF4F8B?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nada-assem&" alt="nada-assem" /></p>
+</td>
+<td width="50%" valign="top">
 
-</br></br>
-	
-## 🐍 A Snake Eating my Contributions Graph
-	
-<p align = "center">
-	<img src = "https://github.com/Nada-Assem/Nada-Assem/blob/main/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
-</p>
+### 🚌 ACT QR
+**QR-based workforce operations system**
+
+Employee check-in on company buses and tracking of cleaning tasks through QR scans, synced in real time with the **Maestro HR** system. Built on **Onion Architecture**, with RESTful APIs serving the web and mobile apps, strong authentication and encrypted data.
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Onion Architecture](https://img.shields.io/badge/Onion_Architecture-7C3AED?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-0891B2?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛵 [Talabat API](https://github.com/Nada-Assem/Talabat)
+**Online food delivery API**
+
+Products, orders and JWT authentication on an Onion Architecture, with AutoMapper, EF Core and Swagger docs.
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 DubaiPhone E-commerce
+**ITI graduation project:** [Back-end](https://github.com/Nada-Assem/DubaiPhoneClone-Backend) · [Front-end](https://github.com/Nada-Assem/DubaiPhoneClone-Frontend)
+
+An ASP.NET Web API, an Angular storefront with language switching and payments, and an MVC admin dashboard with role management.
+
+![ASP.NET](https://img.shields.io/badge/ASP.NET_Web_API-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Unit of Work](https://img.shields.io/badge/Unit_of_Work-6D28D9?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💸 [Money Mover](https://github.com/Nada-Assem/Money_Mover)
+**Banking e-wallet: graduation project (grade: Excellent)**
+
+An e-wallet secured by fingerprint and face recognition, triggered at the right moment by a pattern.
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 [BookStore](https://github.com/Nada-Assem/BookStore)
+**Desktop bookstore management system**
+
+Admin tools for inventory, plus customer features for buying and managing books.
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![Design Patterns](https://img.shields.io/badge/Design_Patterns-7C3AED?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🧭 My Journey
+
+<img src="assets/journey.svg" width="100%" alt="Career timeline from Luxor University in 2019 to Nawa Intelligent Systems in 2026"/>
+
+<br/>
+
+## 💼 Experience
+
+<details open>
+<summary><b>Software Engineer · Backend Developer</b> at <b>Nawa Intelligent Systems</b> · <i>Apr 2026 – Present</i></summary>
+<br/>
+
+- Design and develop scalable server-side applications and RESTful Web APIs with C# and .NET Core.
+- Apply Clean Architecture, SOLID principles and design patterns to keep codebases modular and maintainable.
+- Optimize database performance and scalability for high reliability under production load.
+- Integrate third-party APIs and external systems to extend the platform.
+- Review code and troubleshoot production issues alongside the team.
+- Manage CI/CD pipelines and version control, handling build and deployment workflows.
+
+</details>
+
+<details>
+<summary><b>Software Engineer (.NET)</b> at <b>Advanced Computer Technology (ACT)</b> · <i>Sep 2024 – Mar 2026</i></summary>
+<br/>
+
+- Built and maintained scalable APIs and microservices with .NET, C# and EF Core for POS and CRM systems serving **10,000+ active users**.
+- Optimized SQL Server queries and stored procedures, cutting response times by **up to 40%**.
+- Integrated **AWS SQS** and **Oracle Simphony** for reliable, real-time sync between distributed systems.
+- Designed clean, modular architectures (Clean / Onion) that made new features faster to add.
+- Delivered testable code that follows SOLID, with CI/CD pipelines for automated builds and deployments.
+
+</details>
+
+<details>
+<summary><b>CS Instructor</b> at <b>Almentor</b> · <i>Dec 2024 – Dec 2025</i></summary>
+<br/>
+
+- Taught programming and AI fundamentals to **100+ students** in the *Digital Cubs of Egypt* initiative with the Ministry of Communications and IT.
+
+</details>
+
+<details>
+<summary><b>Coding Instructor</b> at <b>iSchool</b> · <i>Jun 2024 – Dec 2024</i></summary>
+<br/>
+
+- Taught the basics of programming and AI to **150+ students** in the *Digital Buds of Egypt* initiative with the Ministry of Communications and IT.
+
+</details>
+
+<details>
+<summary><b>Full Stack Developer (.NET) Intern</b> at <b>Information Technology Institute (ITI)</b> · <i>Nov 2023 – Apr 2024</i></summary>
+<br/>
+
+- Integrated multiple features and improved backend services across ASP.NET MVC, Web API and Angular, ending with the DubaiPhone graduation project.
+
+</details>
+
+<details>
+<summary><b>ICPC Luxor Community</b> · Technical member · <i>Mar 2020 – Oct 2022</i></summary>
+<br/>
+
+- Organized awareness sessions and mentored students in competitive programming.
+- Volunteered at **ACPC** Luxor (Nov 2021) and assistant-coached a university team at **ECPC** (Aug 2022).
+- Led the HR team (Jan 2022 – Oct 2022).
+
+</details>
+
+<br/>
+
+## 🎓 Education
+
+**B.Sc. Computer Science**, Faculty of Computers and Information, Luxor University · *2019 – 2023*
+
+🗣️ **Languages:** Arabic (native) · English
+
+<br/>
+
+## 📄 My CV
+
+<div align="center">
+
+<a href="https://github.com/Nada-Assem/Nada-Assem/raw/main/assets/Nada_Assem_CV.pdf"><img src="assets/cv-button.svg" width="380" alt="Download my CV (PDF)"/></a>
+
+<sub>Prefer reading it here? <a href="assets/Nada_Assem_CV.pdf">Open the CV on GitHub</a></sub>
+
+</div>
+
+<br/>
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always happy to talk about backend architecture, performance tuning or an interesting problem.
+
+<a href="https://www.linkedin.com/in/nada-assem-3030a81b5/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:nadaassem81@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+<a href="https://github.com/Nada-Assem"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<br/><br/>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. Let's build something scalable together."/>
+
+</div>
