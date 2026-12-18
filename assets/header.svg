@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
-  <title id="title">Nada Assem: Software Engineer, Back End Developer (.NET)</title>
+  <title id="title">Nada Assem: Software Engineer, Full Stack Developer (.NET, Angular)</title>
   <desc id="desc">Animated banner with Nada's name, role and a live microservices graph around .NET.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -118,7 +118,7 @@
       <rect x="404" y="326" width="152" height="32" rx="16" fill="#F472B6" fill-opacity="0.10" stroke="#F472B6" stroke-opacity="0.45"/>
       <text x="480" y="347" fill="#FBCFE8">SOLID Principles</text>
       <rect x="568" y="326" width="126" height="32" rx="16" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.45"/>
-      <text x="631" y="347" fill="#A7F3D0">Cairo, Egypt</text>
+      <text x="631" y="347" fill="#A7F3D0">•Optimize Database</text>
     </g>
 
     <!-- ===== right: live microservices graph ===== -->
