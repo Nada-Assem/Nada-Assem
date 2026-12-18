@@ -19,7 +19,7 @@
 
 I'm a **Back End Developer (.NET)** with **2+ years** of building scalable, production-grade systems. I care about **Clean Architecture**, **Microservices** and **SOLID** code that the next developer is glad to open. My best work happens where business logic gets complicated: data pipelines, payments, real-time sync and slow queries that need to get fast.
 
-Before writing production code I was a **competitive programmer** with the ICPC Luxor community, and I still love teaching: **250+ students** have learned programming and AI from me.
+Before writing production code, I was a **competitive programmer**, and I still love teaching: **250+ students** have learned programming and AI from me.
 
 <br/>
 
